@@ -50,7 +50,8 @@ def C():
         mat = student[0]
         note1 = student[3]
         note2 = student[4]
-        
+
+        # les operateurs arithmitique vu dans le slide 34
         moyenne = (note1 + note2) / 2
         
         # Appel de la fonction B (vu dans le slide 40: Appel de fonction)
@@ -59,14 +60,14 @@ def C():
         # Affichage formate (vu dans le slide 35: Fonction print)
         #les conditions vu dans le slide 35
         if est_admis:
-            print(f"{mat}: ADMIS")
+            print(str(mat) + ": ADMIS")
         else:
-            print(f"{mat}: AJOURNE")
+            print(str(mat) + ": AJOURNE")
 
 #les conditions vu dans le slide 35
 if __name__ == "__main__":
     resultat_json = A(students)
-    print(json.dumps(resultat_json, ))
+    print(json.dumps(resultat_json))
     
     
     
